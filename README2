@@ -1,0 +1,26 @@
+# Task 2: Basic Firewall Configuration with UFW
+
+## Objective
+To set up a basic firewall using UFW (Uncomplicated Firewall) on a Linux system to improve system security by controlling incoming and outgoing network traffic.
+
+## Tools Used
+- **UFW (Uncomplicated Firewall)**
+- **Ubuntu (WSL on Windows)**
+
+## Steps Performed
+1. Updated the system package list.
+2. Installed UFW on Ubuntu.
+3. Configured firewall rules:
+   - Allowed **SSH (port 22)** for remote access.
+   - Denied **HTTP (port 80)** to block web traffic.
+4. Enabled the firewall to start at boot.
+5. Verified firewall rules using `sudo ufw status verbose`.
+
+## Commands Used
+```bash
+sudo apt update
+sudo apt install ufw -y
+sudo ufw allow ssh
+sudo ufw deny http
+sudo ufw enable
+sudo ufw status verbose
